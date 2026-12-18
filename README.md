@@ -1,6 +1,6 @@
 # Financial MIS & Budget Variance Analytics
 
-A formula-driven Microsoft Excel portfolio project for management information systems (MIS), financial planning and analysis (FP&A), and business analytics. **Original AI-assisted practice project using synthetic data**, not company accounts or actual financial results. Personal validation and skill practice are in progress.
+A formula-driven Microsoft Excel portfolio project for management information systems (MIS), financial planning and analysis (FP&A), and business analytics. This portfolio case study uses synthetic data, not company accounts or actual financial results.
 
 ## Business problem
 
